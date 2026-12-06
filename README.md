@@ -1,7 +1,11 @@
 # Credit Derivatives Statistical Arbitrage
 
-Research on **statistical arbitrage in the credit market**, written during my MSc thesis in credit derivatives
-quantitative research (Politecnico di Milano × Allianz Trade, 2025). The thesis itself is not included.
+A prototype of a **statistical arbitrage strategy in the credit market**, built on the side of my MSc thesis
+in credit derivatives quantitative research (Politecnico di Milano × Allianz Trade, 2025).
+
+> **This is not my thesis.** The thesis was on a related but different subject: *Strategic Utilization of CDS
+> Overlay for Hedging Excess Credit Risk within Trade Credit Insurance*, and it is not included here. While working
+> on it I explored nearby ideas with CDS indices and cointegration; this repository gathers those experiments.
 
 The idea is **pairs trading**: find two credit instruments whose spreads share a long-run equilibrium
 (cointegration), trade the deviation of their spread from that equilibrium, and close the position when it mean-reverts.
